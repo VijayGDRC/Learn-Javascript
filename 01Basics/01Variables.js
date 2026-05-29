@@ -1,0 +1,10 @@
+/* 
+prefor to not use var because of 
+issue in block scope and functional scope 
+
+use let and const 
+
+let is block scope variable and functionscop variable 
+
+const is we can not change onse declared 
+*/

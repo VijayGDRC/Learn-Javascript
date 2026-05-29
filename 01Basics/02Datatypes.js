@@ -1,0 +1,9 @@
+/*
+number
+big int
+string 
+boolean
+null
+Undefined
+symbole
+ */
